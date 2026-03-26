@@ -1,18 +1,52 @@
-🎬 Sistema de Locação de Mídias
+# 🎬 Sistema de Locação de Mídias
 
-Este projeto é uma aplicação web desenvolvida com Django para gerenciamento de locação de mídias, permitindo o controle de clientes, itens disponíveis e registros de locações.
+---
 
-📌 Sobre o Projeto
+## 📌 Sobre o Projeto
 
-O sistema tem como objetivo simular o funcionamento de uma locadora, possibilitando:
+Este projeto é uma aplicação web desenvolvida com **Django**, com o objetivo de gerenciar uma locadora de mídias, permitindo o controle de clientes, itens disponíveis e registros de locação.
 
-Cadastro de clientes
-Cadastro de mídias (filmes, etc.)
-Controle de locações
-Organização de dados em banco
-Interface web com templates HTML
+A aplicação simula um sistema real de locadora, sendo ideal para fins acadêmicos e prática de desenvolvimento web com Python.
 
-🛠️ Tecnologias Utilizadas
-Python
-Django
-HTML / CSS
+---
+
+## 🎯 Objetivo
+
+Desenvolver um sistema completo para:
+
+- Gerenciar mídias 🎥  
+- Controlar clientes 👤  
+- Registrar locações 🔄  
+- Organizar dados de forma eficiente 💾  
+
+---
+
+## 🚀 Funcionalidades
+
+- 📌 Cadastro de mídias  
+- 👤 Cadastro de clientes  
+- 🔄 Registro de locações  
+- 📋 Listagem de dados  
+- 💾 Persistência com banco de dados SQLite  
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+| Tecnologia | Descrição |
+|----------|--------|
+| 🐍 Python | Linguagem principal |
+| 🌐 Django | Framework web |
+| 🗄️ SQLite | Banco de dados |
+| 🎨 HTML/CSS | Interface do sistema |
+
+---
+## 👩‍💻 Autoras
+
+Projeto desenvolvido por:
+
+- Ana Roberta Fornari
+- Lívia Santos
+
+---
+
